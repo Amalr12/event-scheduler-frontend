@@ -1,26 +1,27 @@
+
 import React, { useEffect, useState } from 'react'
 import { getEventAPI } from '../Services/allApi';
 
-function UserPage() {
-      const[allEvents,setAllEvents]=useState([])
-
+function User() {
+       const[allEvents,setAllEvents]=useState([])
     
-        const getEvent= async ()=>{
-            try {
-                const result= await getEventAPI()
-                // console.log(result);
-                setAllEvents(result.data)
-                
-            } catch (error) {
-                console.log("Something went wrong");
+        
+            const getEvent= async ()=>{
+                try {
+                    const result= await getEventAPI()
+                    // console.log(result);
+                    setAllEvents(result.data)
+                    
+                } catch (error) {
+                    console.log("Something went wrong");
+                }
             }
-        }
-          useEffect(()=>{
-                getEvent()
-            },[])
+              useEffect(()=>{
+                    getEvent()
+                },[])
   return (
     <>
-<div className='home '>
+    <div className='home '>
                 
                     <h1 className='text-4xl text-red-500 font-bold justify-center flex pt-10'>Event Scheduler</h1>
                     <h1 className='text-xl font-bold text-white p-5'>Welcome User</h1>
@@ -58,4 +59,4 @@ function UserPage() {
   )
 }
 
-export default UserPage
+export default User

@@ -8,7 +8,9 @@ import { Route, Routes } from 'react-router-dom'
 import Auth from '../Pages/Auth'
 import Home from '../Pages/Home'
 import AdminPage from '../Pages/AdminPage'
-import UserPage from '../Pages/userPage'
+import User from '../Pages/User'
+
+
 
 
 
@@ -25,7 +27,7 @@ function App() {
         <Route path='/register' element={<Auth register/>} />
         <Route path='/' element={<Home />} />
         <Route path='/admin-page' element={<AdminPage/>} />
-            <Route path='/user-page' element={<UserPage/>} />
+            <Route path='/user-page' element={<User/>} />
       </Routes>
 
     </>
