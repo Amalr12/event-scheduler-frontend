@@ -105,7 +105,7 @@ function Auth({register}) {
                     <div className='md:grid grid-cols-3 w-full mt-9'>
                         <div></div>
                         <div className='p-5'>
-                            <form action="" className='bg-gray-900 p-0 rounded flex justify-center items-center flex-col w-full p-10'>
+                            <form action="" className='bg-gray-900  rounded flex justify-center items-center flex-col w-full p-10'>
                                 <div style={{ width: "70px", height: "70px", borderRadius: "50%", border: "1px solid white" }} className='flex justify-center items-center text-white'>
                                     <FaRegUserCircle className='text-7xl' />
                                 </div>
