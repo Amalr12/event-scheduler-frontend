@@ -1,0 +1,1 @@
+export const serverURL = "hhttps://event-schedule-app-server-1.onrender.comm"
